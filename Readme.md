@@ -14,6 +14,3 @@ Este repositório contém o primeiro trabalho (T1) desenvolvido para a disciplin
 ## Documentação do Algoritmo
 
 A explicação sobre o funcionamento do algoritmo encontra-se comentada no arquivo `src/search.c`. Embora a descrição seja simplificada
-  ---
-### Como compilar
-Professor, utilize as flags do makefile, ou apenas "make all";
